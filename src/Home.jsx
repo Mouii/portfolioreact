@@ -79,11 +79,6 @@ const Home = () => {
         setMuted(!muted);
     };
 
-    const handlePDFOpening = () => {
-        const pdfUrl = `/assets/CV_Kévin_Prud'homme_${i18n.language === 'en' ? 'EN' : 'FR'}.pdf`; // Replace with your actual PDF URL
-        window.open(pdfUrl, '_blank');
-    };
-
     return (
         <div className='wrapper'>
             <Header />
@@ -108,13 +103,6 @@ const Home = () => {
                 onClick={() => setOpenScroll('about')}
                 data-tooltip-id='my-tooltip'
                 data-tooltip-content={t('about')}
-            />
-            <div
-                className='highlight waterfall'
-                tabIndex='0'
-                onClick={() => handlePDFOpening()}
-                data-tooltip-id='my-tooltip'
-                data-tooltip-content={t('curriculumVitae')}
             />
             <div
                 className='highlight table'
