@@ -13,7 +13,6 @@ import clickSound from './sounds/parchment.mp3';
 
 const Home = () => {
     const { t } = useTranslation();
-    const { i18n } = useTranslation();
 
     const [openScroll, setOpenScroll] = useState(null);
     const [isClosing, setIsClosing] = useState(false);
